@@ -1,0 +1,110 @@
+{
+  "shortName": "IAS-20",
+  "alternateName": "IAS-2027",
+  "title": "20th International Conference on Intelligent Autonomous Systems",
+  "startDate": "2027-11-27",
+  "endDate": "2027-11-30",
+  "venue": "Keio University, Hiyoshi Campus",
+  "city": "Yokohama, Japan",
+  "address": "4-1-1 Hiyoshi, Kohoku-ku, Yokohama, Kanagawa 223-8521, Japan",
+  "building": "TBD",
+  "chair": {
+    "name": "Masaki Takahashi",
+    "role": "Organizing Committee Chair",
+    "title": "Professor",
+    "affiliation": "Department of System Design Engineering, Faculty of Science and Technology, Keio University",
+    "url": "https://www.keio.ac.jp/en/researcher/100011703/"
+  },
+  "links": {
+    "campus": "https://www.keio.ac.jp/en/about/campus/hiyoshi/",
+    "map": "https://www.keio.ac.jp/en/about/campus/hiyoshi/map/",
+    "maps": "https://www.google.com/maps/search/?api=1&query=Keio+University+Hiyoshi+Campus+Yokohama+Japan"
+  },
+  "contact": "Coming Soon",
+  "deadlineTimezone": "TBD",
+  "dates": [
+    {
+      "id": "submission-open",
+      "label": "Paper submission opens",
+      "date": "2027-04-01",
+      "type": "submission"
+    },
+    {
+      "id": "special-proposal",
+      "label": "Special session proposals",
+      "date": "2027-04-15",
+      "type": "proposal"
+    },
+    {
+      "id": "special-notification",
+      "label": "Special session proposal notification",
+      "date": "2027-04-30",
+      "type": "proposal"
+    },
+    {
+      "id": "workshop-proposal",
+      "label": "Workshop / tutorial proposals",
+      "date": "2027-05-14",
+      "type": "proposal"
+    },
+    {
+      "id": "workshop-notification",
+      "label": "Workshop / tutorial proposal notification",
+      "date": "2027-05-28",
+      "type": "proposal"
+    },
+    {
+      "id": "paper-deadline",
+      "label": "Regular & special session papers",
+      "date": "2027-06-30",
+      "type": "submission",
+      "featured": true
+    },
+    {
+      "id": "acceptance",
+      "label": "Notification of acceptance",
+      "date": "2027-09-01",
+      "type": "submission",
+      "featured": true
+    },
+    {
+      "id": "registration-open",
+      "label": "Registration opens",
+      "date": "2027-09-01",
+      "type": "registration"
+    },
+    {
+      "id": "camera-ready",
+      "label": "Camera-ready papers",
+      "date": "2027-09-30",
+      "type": "submission",
+      "featured": true
+    },
+    {
+      "id": "author-registration",
+      "label": "Author registration & payment",
+      "date": "2027-09-30",
+      "type": "registration",
+      "featured": true
+    },
+    {
+      "id": "early-registration",
+      "label": "Early registration",
+      "date": "2027-10-15",
+      "type": "registration",
+      "featured": true
+    },
+    {
+      "id": "final-program",
+      "label": "Final program announcement",
+      "date": "2027-10-29",
+      "type": "program"
+    },
+    {
+      "id": "advance-registration",
+      "label": "Advance registration",
+      "date": "2027-11-12",
+      "type": "registration"
+    }
+  ]
+}
