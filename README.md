@@ -1,6 +1,6 @@
 # IAS-20 / IAS-2027 conference website
 
-English website for the **20th International Conference on Intelligent Autonomous Systems**, November 27–30, 2027, at **Keio University, Hiyoshi Campus, Yokohama, Japan**.
+English website for the **The 20th International Conference on Intelligent Autonomous Systems**, November 27–30, 2027, at **Keio University, Hiyoshi Campus, Yokohama, Japan**.
 
 Organizing Committee Chair: **Masaki Takahashi**.
 
@@ -50,7 +50,7 @@ Describe the desired change in ChatGPT/Codex, edit the shared source, regenerate
 
 ## Assets and license
 
-Masaki Takahashi supplied the Hiyoshi Campus photograph for the IAS-20 website. The photograph is stored as `dist/assets/hiyoshi-ginkgo.webp`. Preserve the photographer credit. See [LICENSES.md](LICENSES.md) for the scope of use and display adjustments.
+Masaki Takahashi supplied the Hiyoshi Campus photograph for the IAS-20 website. The edited photograph, with people digitally removed, is stored as `dist/assets/hiyoshi-ginkgo-edited.webp`. Preserve the photographer credit. See [LICENSES.md](LICENSES.md) for the scope of use and display adjustments.
 
 ## Official deployment references
 
