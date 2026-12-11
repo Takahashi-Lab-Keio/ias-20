@@ -4,10 +4,10 @@
 
 Masaki Takahashi photographed the ginkgo-lined avenue at Keio University’s Hiyoshi Campus and supplied the image for use on the IAS-20 conference website. The campus view does not indicate a confirmed conference building or room.
 
-- Photographer and credit line: Photo: Masaki Takahashi
-- Website asset: `dist/assets/hiyoshi-ginkgo.webp` (1536 × 2048 pixels)
-- Source: `IMG_1850.webp`, supplied directly by the photographer
-- Display: The site retains the supplied image unchanged. CSS crops it for each layout, gently adjusts the color balance, saturation and brightness, and adds a dark gradient behind the homepage text.
+- Photographer and credit line: Photo: Masaki Takahashi (people removed with AI assistance)
+- Website asset: `dist/assets/hiyoshi-ginkgo-edited.webp` (1086 × 1448 pixels)
+- Source: `IMG_1850.webp`, supplied directly by the photographer; AI-assisted editing removed people from the scene. The edited image was approved for website use.
+- Display: The site uses the approved edited image, converted to WebP for the web. CSS crops it for each layout, gently adjusts the color balance, saturation and brightness, and adds a dark gradient behind the homepage text.
 
 Permission covers use on this conference website. No general reuse license is granted by this file.
 

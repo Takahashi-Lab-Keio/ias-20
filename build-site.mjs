@@ -30,8 +30,8 @@ const nav = [
 ];
 const arrow = '<svg class="icon icon-arrow" viewBox="0 0 20 20" aria-hidden="true" focusable="false"><path d="M4 16 16 4M5 4h11v11" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>';
 const status = (label = 'Coming Soon', kind = 'neutral') => `<span class="status${kind ? ` status-${kind}` : ''}">${esc(label)}</span>`;
-const credit = 'Masaki Takahashi';
-const campusPhoto = (extra = '') => `<img src="assets/hiyoshi-ginkgo.webp" width="1536" height="2048" alt="Golden ginkgo trees line the avenue leading to the Keio University building on Hiyoshi Campus." ${extra}>`;
+const credit = 'Masaki Takahashi (people removed with AI assistance)';
+const campusPhoto = (extra = '') => `<img src="assets/hiyoshi-ginkgo-edited.webp" width="1086" height="1448" alt="Golden ginkgo trees line the avenue leading to the Keio University building on Hiyoshi Campus." ${extra}>`;
 const link = (href, label, className = 'text-link') => `<a class="${className}" href="${esc(href)}">${esc(label)} ${arrow}</a>`;
 const dateTable = (ids, caption = 'Tentative dates — subject to confirmation.') => `<table class="data-table"><caption>${esc(caption)}</caption><thead><tr><th scope="col">Milestone</th><th scope="col">Tentative date</th></tr></thead><tbody>${ids.map(id => {const d = date(id);return `<tr><th scope="row">${esc(d.label)}</th><td>${time(d.date)}</td></tr>`;}).join('')}</tbody></table>`;
 const detailsTable = (rows, first = 'Item', second = 'Details') => `<table class="data-table"><thead><tr><th scope="col">${esc(first)}</th><th scope="col">${esc(second)}</th></tr></thead><tbody>${rows.map(([label, value]) => `<tr><th scope="row">${esc(label)}</th><td${value === 'TBD' || value === 'Coming Soon' ? ' class="tbd"' : ''}>${esc(value)}</td></tr>`).join('')}</tbody></table>`;
@@ -41,7 +41,7 @@ const notice = (title, text) => `<div class="notice"><h2>${esc(title)}</h2><p>${
 
 function header(current) {
   return `<a class="skip-link" href="#main-content">Skip to content</a>
-  <div class="utility-bar"><div class="wrap utility-inner"><span>20th International Conference on Intelligent Autonomous Systems</span><span>${esc(data.city)} · ${data.year}</span></div></div>
+  <div class="utility-bar"><div class="wrap utility-inner"><span>The 20th International Conference on Intelligent Autonomous Systems</span><span>${esc(data.city)} · ${data.year}</span></div></div>
   <header class="site-header"><div class="wrap header-inner">
     <a class="brand" href="index.html" aria-label="IAS-20 home"><span class="brand-main">IAS–20</span><span class="brand-year">${data.year}<span>YOKOHAMA</span></span></a>
     <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-nav" aria-label="Open navigation menu"><span class="menu-lines" aria-hidden="true"><i></i><i></i><i></i></span>Menu</button>
@@ -75,7 +75,7 @@ function subpage(slug, title, intro, content, sidebar = eventSide()) {
 const pages = {};
 pages.index = shell('index', 'IAS-20 · Yokohama 2027', `${data.title}, ${data.dateLabel}. ${data.venue}, ${data.city}.`, `<main id="main-content">
   <section class="hero" aria-labelledby="conference-title">${campusPhoto('class="hero-image" fetchpriority="high"')}
-    <div class="wrap hero-content"><p class="eyebrow">Intelligent Autonomous Systems · Yokohama, Japan</p><h1 id="conference-title">IAS–20 <span>2027</span></h1><p class="hero-title">20th International Conference on <br>Intelligent Autonomous Systems</p><p class="hero-date">${esc(data.dateLabel)}</p><p class="hero-location">${esc(data.venue)}<br>${esc(data.city)}</p><div class="actions"><a class="button button-primary" href="cfp.html">Call for Papers ${arrow}</a><a class="button button-light" href="#important-dates">Important Dates <span aria-hidden="true">↓</span></a></div></div>
+    <div class="wrap hero-content"><p class="eyebrow">Intelligent Autonomous Systems · Yokohama, Japan</p><h1 id="conference-title">IAS–20 <span>2027</span></h1><p class="hero-title">The 20th International Conference on <br>Intelligent Autonomous Systems</p><p class="hero-date">${esc(data.dateLabel)}</p><p class="hero-location">${esc(data.venue)}<br>${esc(data.city)}</p><div class="actions"><a class="button button-primary" href="cfp.html">Call for Papers ${arrow}</a><a class="button button-light" href="#important-dates">Important Dates <span aria-hidden="true">↓</span></a></div></div>
     <p class="hero-caption">Hiyoshi Campus in autumn.<br>Conference building and rooms: TBD.</p>
   </section>
   <div class="wrap"><p class="photo-credit">Photo: ${credit}</p></div>
