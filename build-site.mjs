@@ -30,8 +30,8 @@ const nav = [
 ];
 const arrow = '<svg class="icon icon-arrow" viewBox="0 0 20 20" aria-hidden="true" focusable="false"><path d="M4 16 16 4M5 4h11v11" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>';
 const status = (label = 'Coming Soon', kind = 'neutral') => `<span class="status${kind ? ` status-${kind}` : ''}">${esc(label)}</span>`;
-const credit = `<a href="https://commons.wikimedia.org/wiki/User:Kakidai">Kakidai</a> / <a href="https://commons.wikimedia.org/wiki/File:Keio_University_Hiyoshi_Campus_(3).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>. Cropped for layout; color overlay where shown.`;
-const campusPhoto = (extra = '') => `<img src="assets/hiyoshi-campus.jpg" width="1280" height="762" alt="Autumn ginkgo trees along the main avenue of Keio University's Hiyoshi Campus." ${extra}>`;
+const credit = 'Masaki Takahashi';
+const campusPhoto = (extra = '') => `<img src="assets/hiyoshi-ginkgo.webp" width="1536" height="2048" alt="Golden ginkgo trees line the avenue leading to the Keio University building on Hiyoshi Campus." ${extra}>`;
 const link = (href, label, className = 'text-link') => `<a class="${className}" href="${esc(href)}">${esc(label)} ${arrow}</a>`;
 const dateTable = (ids, caption = 'Tentative dates — subject to confirmation.') => `<table class="data-table"><caption>${esc(caption)}</caption><thead><tr><th scope="col">Milestone</th><th scope="col">Tentative date</th></tr></thead><tbody>${ids.map(id => {const d = date(id);return `<tr><th scope="row">${esc(d.label)}</th><td>${time(d.date)}</td></tr>`;}).join('')}</tbody></table>`;
 const detailsTable = (rows, first = 'Item', second = 'Details') => `<table class="data-table"><thead><tr><th scope="col">${esc(first)}</th><th scope="col">${esc(second)}</th></tr></thead><tbody>${rows.map(([label, value]) => `<tr><th scope="row">${esc(label)}</th><td${value === 'TBD' || value === 'Coming Soon' ? ' class="tbd"' : ''}>${esc(value)}</td></tr>`).join('')}</tbody></table>`;
