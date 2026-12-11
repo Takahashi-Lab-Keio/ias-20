@@ -50,7 +50,7 @@ Describe the desired change in ChatGPT/Codex, edit the shared source, regenerate
 
 ## Assets and license
 
-The Hiyoshi Campus photograph is by Kakidai, from Wikimedia Commons, under **CC BY-SA 4.0**. Keep the visible author/source/license links and disclosure of display cropping and overlays. Full details are in [LICENSES.md](LICENSES.md).
+Masaki Takahashi supplied the Hiyoshi Campus photograph for the IAS-20 website. The photograph is stored as `dist/assets/hiyoshi-ginkgo.webp`. Preserve the photographer credit. See [LICENSES.md](LICENSES.md) for the scope of use and display adjustments.
 
 ## Official deployment references
 
